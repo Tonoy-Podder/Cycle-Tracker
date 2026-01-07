@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Women's Health Tracker</title>
+    <link rel="stylesheet" href="style.css">     
+</head>
+
+<body>
+<div class="container">
+    <h2>Cycle Tracker</h2>
+
+    <div class="input-group">
+        <label>Start date of last period:</label>
+        <input type="date" id="last-date">
+    </div>
+
+    <div class="input-group">
+        <label>Cycle length (avg 28 days):</label>
+        <input type="number" id="cycle-length" value="28">
+    </div>
+
+    <button onclick="calculateAndSave()">Predict & Save Month</button>
+   
+    <div class="result-card">
+        <span>Next Predicted Period:</span>
+        <h3 id="prediction">-- -- ----</h3>
+    </div>
+
+    <div class="history-section">
+        <h4>Past Logged Cycles</h4>
+        <ul id="history-list"></ul>
+    </div>
+</div>
+
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
